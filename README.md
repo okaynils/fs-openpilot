@@ -222,7 +222,8 @@ baselines, benchmark runs, team profiles. See [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## Acknowledgements and licenses
 
-- **Code:** MIT. See [LICENSE](LICENSE).
+- **Original fs-openpilot code and additions:** © 2026 Nils Fahrni and fs-openpilot contributors,
+  licensed under MIT. See [LICENSE](LICENSE).
 - **openpilot code and model:** MIT, © comma.ai. Ported functions are marked in their docstrings, and the
   model weights are downloaded from the pinned openpilot commit.
 - **Optional dependencies:**
